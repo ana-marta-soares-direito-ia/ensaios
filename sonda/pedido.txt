@@ -1,5 +1,6 @@
-46
+47
+https://cursos-ana-marta-soares.pages.dev/detector-de-falsificacoes-programa/
+https://cursos-ana-marta-soares.pages.dev/detector-de-falsificacoes-programa/motor.js
 https://cursos-ana-marta-soares.pages.dev/reconstituicao-da-burla-programa/
-https://cursos-ana-marta-soares.pages.dev/reconstituicao-da-burla-programa/app.js
-https://cursos-ana-marta-soares.pages.dev/reconstituicao-da-burla/
-# 1795974166
+https://cursos-ana-marta-soares.pages.dev/detector-de-falsificacoes/
+# 1795975136
