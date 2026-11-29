@@ -1,5 +1,10 @@
-48
+49
+https://cursos-ana-marta-soares.pages.dev/fontes-abertas-programa/
+https://cursos-ana-marta-soares.pages.dev/fontes-abertas-programa/motor.js
 https://cursos-ana-marta-soares.pages.dev/treino-antifraude-programa/
-https://cursos-ana-marta-soares.pages.dev/treino-antifraude-programa/conteudo.js
-https://cursos-ana-marta-soares.pages.dev/treino-antifraude/
-# 1795976123
+https://cursos-ana-marta-soares.pages.dev/detector-de-falsificacoes-programa/
+https://cursos-ana-marta-soares.pages.dev/reconstituicao-da-burla-programa/
+https://cursos-ana-marta-soares.pages.dev/verificador-de-pagamentos-programa/
+https://cursos-ana-marta-soares.pages.dev/departamento-laboral/
+https://cursos-ana-marta-soares.pages.dev/fontes-abertas/
+# 1795976847
