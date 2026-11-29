@@ -1,4 +1,6 @@
 60
-https://cursos-ana-marta-soares.pages.dev/departamento-penal/?v=5
-https://cursos-ana-marta-soares.pages.dev/registo-de-tentativas-suplemento/?v=5
-# 1795784300
+https://cursos-ana-marta-soares.pages.dev/verificador-de-pagamentos-programa/?v=2
+https://cursos-ana-marta-soares.pages.dev/verificador-de-pagamentos-programa/motor.js?v=2
+https://cursos-ana-marta-soares.pages.dev/verificador-de-pagamentos/?v=2
+https://cursos-ana-marta-soares.pages.dev/departamento-penal/?v=7
+# 1795972329
