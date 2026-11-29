@@ -1,6 +1,26 @@
-47
-https://cursos-ana-marta-soares.pages.dev/detector-de-falsificacoes-programa/
-https://cursos-ana-marta-soares.pages.dev/detector-de-falsificacoes-programa/motor.js
-https://cursos-ana-marta-soares.pages.dev/reconstituicao-da-burla-programa/
-https://cursos-ana-marta-soares.pages.dev/detector-de-falsificacoes/
-# 1795975136
+49
+https://publicacoes.mj.pt/Pesquisa.aspx
+https://rcbe.justica.gov.pt/
+https://ec.europa.eu/taxation_customs/vies/
+https://www.citius.mj.pt/portal/consultas/consultascire.aspx
+https://www.base.gov.pt/Base4/pt/pesquisa/
+https://www.bportugal.pt/entidades-autorizadas
+https://web3.cmvm.pt/sdi/ifs/app/pesquisa_nome.cfm
+https://www.cmvm.pt/PInstitucional/Content?Input=3D4F1B8B0F1A5C3F
+https://www.asf.com.pt/
+https://www.impic.pt/impic/pt-pt/consultar/empresas-titulares-de-alvara-ou-certificado
+https://rnt.turismodeportugal.pt/RNT/Pesquisa_AVT.aspx
+https://www.sanctionsmap.eu/
+https://www.dns.pt/pt/ferramentas/whois/
+https://web.archive.org/web/2020*/example.com
+https://crt.sh/?q=example.com
+https://transparencyreport.google.com/safe-browsing/search?url=example.com
+https://www.livroreclamacoes.pt/Inicio/
+https://cloudflare-dns.com/dns-query?name=example.com&type=MX
+https://dns.google/resolve?name=example.com&type=TXT
+https://rdap.org/domain/example.com
+https://rdap.org/domain/dns.pt
+https://eportugal.gov.pt/empresas/Services/Online/Pedidos.aspx?service=CCP
+https://registo.justica.gov.pt/
+https://portal.oa.pt/advogados/pesquisa-de-advogados/
+# 1795975739
