@@ -1,0 +1,299 @@
+{
+ "sistema": "darwin",
+ "certos": 73,
+ "falhados": 0,
+ "ensaios": [
+  {
+   "ensaio": "reconhece a chave Anthropic",
+   "passou": true
+  },
+  {
+   "ensaio": "reconhece a chave OpenAI",
+   "passou": true
+  },
+  {
+   "ensaio": "reconhece a chave Google",
+   "passou": true
+  },
+  {
+   "ensaio": "reconhece a chave DeepSeek",
+   "passou": true
+  },
+  {
+   "ensaio": "reconhece a chave GitHub",
+   "passou": true
+  },
+  {
+   "ensaio": "duas chaves na mesma linha",
+   "passou": true
+  },
+  {
+   "ensaio": "não confunde: sk-xxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "passou": true
+  },
+  {
+   "ensaio": "não confunde: sk-ant-your-api-key-here-your-",
+   "passou": true
+  },
+  {
+   "ensaio": "não confunde: OPENAI_API_KEY=sk-...",
+   "passou": true
+  },
+  {
+   "ensaio": "não confunde: AIzaSyXXXXXXXXXXXXXXXXXXXXXXXX",
+   "passou": true
+  },
+  {
+   "ensaio": "não confunde: task-management-and-risk-asses",
+   "passou": true
+  },
+  {
+   "ensaio": "não confunde: O artigo 33.º do Regulamento e",
+   "passou": true
+  },
+  {
+   "ensaio": "não confunde: https://example.com/disk-usage",
+   "passou": true
+  },
+  {
+   "ensaio": "a máscara não revela a chave",
+   "passou": true
+  },
+  {
+   "ensaio": "encontra a chave no ficheiro .env",
+   "passou": true
+  },
+  {
+   "ensaio": "encontra as chaves no ficheiro de notas",
+   "passou": true
+  },
+  {
+   "ensaio": "encontra a chave na configuração do assistente",
+   "passou": true
+  },
+  {
+   "ensaio": "encontra a chave no histórico de comandos",
+   "passou": true
+  },
+  {
+   "ensaio": "não percorre as pastas de bibliotecas",
+   "passou": true
+  },
+  {
+   "ensaio": "assinala a chave privada fora da pasta .ssh, e só essa",
+   "passou": true
+  },
+  {
+   "ensaio": "assinala o ficheiro com nome de palavras-passe, sem o abrir",
+   "passou": true
+  },
+  {
+   "ensaio": "os exemplos de documentação não contam",
+   "passou": true
+  },
+  {
+   "ensaio": "a leitura de conjunto devolve as chaves",
+   "passou": true
+  },
+  {
+   "ensaio": "a resposta do programa nunca traz as chaves",
+   "passou": true
+  },
+  {
+   "ensaio": "vê o servidor de IA aberto a outros computadores",
+   "passou": true
+  },
+  {
+   "ensaio": "distingue o serviço que só aceita este computador",
+   "passou": true
+  },
+  {
+   "ensaio": "lê as ligações e os programas do sistema",
+   "passou": true
+  },
+  {
+   "ensaio": "sem indicadores do alerta numa máquina limpa",
+   "passou": true
+  },
+  {
+   "ensaio": "retira a chave do ficheiro .env",
+   "passou": true
+  },
+  {
+   "ensaio": "o cofre fica à guarda do sistema",
+   "passou": true
+  },
+  {
+   "ensaio": "a chave não fica em claro na pasta do programa",
+   "passou": true
+  },
+  {
+   "ensaio": "retira a chave da configuração do assistente sem a estragar",
+   "passou": true
+  },
+  {
+   "ensaio": "retira a chave do histórico de comandos",
+   "passou": true
+  },
+  {
+   "ensaio": "depois da retirada: três chaves em claro, três no cofre",
+   "passou": true
+  },
+  {
+   "ensaio": "as marcas deixadas não são lidas como chaves",
+   "passou": true
+  },
+  {
+   "ensaio": "repõe a chave no ficheiro, igual ao original",
+   "passou": true
+  },
+  {
+   "ensaio": "repõe a chave na configuração do assistente",
+   "passou": true
+  },
+  {
+   "ensaio": "recusa repor quando a marca já não está no ficheiro, e mantém a chave no cofre",
+   "passou": true
+  },
+  {
+   "ensaio": "elimina a chave antiga do cofre",
+   "passou": true
+  },
+  {
+   "ensaio": "recusa retirar uma chave que não existe",
+   "passou": true
+  },
+  {
+   "ensaio": "mantém as permissões do ficheiro alterado",
+   "passou": true
+  },
+  {
+   "ensaio": "põe um aviso de parte",
+   "passou": true
+  },
+  {
+   "ensaio": "volta a mostrar os avisos postos de parte",
+   "passou": true
+  },
+  {
+   "ensaio": "as acções ficam no registo, sem a chave",
+   "passou": true
+  },
+  {
+   "ensaio": "regista a resposta sobre o segundo factor",
+   "passou": true
+  },
+  {
+   "ensaio": "recusa uma conta desconhecida",
+   "passou": true
+  },
+  {
+   "ensaio": "uma página da Internet não consegue dar ordens ao programa",
+   "passou": true
+  },
+  {
+   "ensaio": "avalia os serviços conhecidos",
+   "passou": true
+  },
+  {
+   "ensaio": "não alarma com as portas próprias do sistema",
+   "passou": true
+  },
+  {
+   "ensaio": "lê o formato do Linux",
+   "passou": true
+  },
+  {
+   "ensaio": "lê o formato do Mac",
+   "passou": true
+  },
+  {
+   "ensaio": "fecha o serviço à rede na firewall",
+   "passou": true
+  },
+  {
+   "ensaio": "o programa fica bloqueado na firewall do macOS",
+   "passou": true
+  },
+  {
+   "ensaio": "o painel passa a mostrá-lo como fechado",
+   "passou": true
+  },
+  {
+   "ensaio": "volta a abrir o serviço à rede",
+   "passou": true
+  },
+  {
+   "ensaio": "o programa deixa de estar bloqueado na firewall do macOS",
+   "passou": true
+  },
+  {
+   "ensaio": "recusa reabrir uma porta que não fechou",
+   "passou": true
+  },
+  {
+   "ensaio": "reconhece um endereço do alerta numa ligação em curso",
+   "passou": true
+  },
+  {
+   "ensaio": "reconhece o endereço do revendedor nos nomes contactados",
+   "passou": true
+  },
+  {
+   "ensaio": "reconhece o nome de uma ferramenta do alerta, e só esse",
+   "passou": true
+  },
+  {
+   "ensaio": "uma linha comentada no ficheiro de nomes não conta",
+   "passou": true
+  },
+  {
+   "ensaio": "lê o ficheiro de nomes do sistema",
+   "passou": true
+  },
+  {
+   "ensaio": "o endereço do revendedor entra na lista de endereços travados",
+   "passou": true
+  },
+  {
+   "ensaio": "painel: mostra as chaves em claro, mascaradas",
+   "passou": true
+  },
+  {
+   "ensaio": "painel: o separador mostra o número de pontos",
+   "passou": true
+  },
+  {
+   "ensaio": "painel: mostra as quatro secções",
+   "passou": true
+  },
+  {
+   "ensaio": "painel: retira a chave com um clique",
+   "passou": true
+  },
+  {
+   "ensaio": "painel: repõe a chave com um clique",
+   "passou": true
+  },
+  {
+   "ensaio": "painel: regista a confirmação de uma conta",
+   "passou": true
+  },
+  {
+   "ensaio": "painel: a visão geral inclui os ataques com IA",
+   "passou": true
+  },
+  {
+   "ensaio": "painel: a faixa soma os pontos",
+   "passou": true
+  },
+  {
+   "ensaio": "relatório: tem a secção dos ataques com IA, sem as chaves",
+   "passou": true
+  },
+  {
+   "ensaio": "painel: sem erros na consola",
+   "passou": true
+  }
+ ]
+}
