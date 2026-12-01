@@ -52,6 +52,12 @@ jobs:
       - name: Regras de detecção
         if: always()
         run: cd "$RUNNER_TEMP/p/proteja-se" && node testes.js 2>&1 | grep -v "^Warning\|^Require\|^- " | cut -c1-600
+      - name: Ataques com IA (chaves, cofre, firewall, indicadores e painel)
+        if: always()
+        run: |
+          cd "$RUNNER_TEMP/p/proteja-se"; S=0; RESULTADO=r/ataques.json node ensaios/ensaio-ataques.js r > r/ataques.txt 2>&1 || S=$?; grep -v "^Warning\|^Require\|^- " r/ataques.txt | cut -c1-1500
+          cd "$GITHUB_WORKSPACE"; R="chave-${{ github.run_id }}-${{ matrix.nome }}"; mkdir -p "resultados/${{ matrix.nome }}"; cp "$RUNNER_TEMP"/p/proteja-se/r/ataques* "resultados/${{ matrix.nome }}/" 2>/dev/null || true
+          git add resultados; git commit -q -m "ataques $R" || true; git push -q origin "$R" || true; exit $S
       - name: Ficheiros difíceis
         if: always()
         run: cd "$RUNNER_TEMP/p/proteja-se" && RESULTADO=r/dificeis.json node ensaios/ensaio-dificeis.js 2>&1 | grep -v "^Warning\|^Require\|^- " | cut -c1-900
