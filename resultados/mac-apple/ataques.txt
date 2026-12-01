@@ -1,0 +1,4 @@
+Guarda da chave do cofre no Mac: Porta-chaves do macOS
+Programa a bloquear no Mac: node
+FALHOU: fecha o serviço à rede na firewall -> {"codigo":409,"j":{"erro":"Não foi possível identificar o programa que abriu esta porta. Feche-o, ou bloqueie-o nas definições da firewall."}}
+68 certos, 1 falhados
