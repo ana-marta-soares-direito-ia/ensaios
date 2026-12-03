@@ -1,0 +1,32 @@
+{
+ "sistema": "win32",
+ "guarda": "protecção de dados do Windows",
+ "certos": 6,
+ "falhados": 0,
+ "ensaios": [
+  {
+   "ensaio": "primeira sessão: liga o correio e a Eupago",
+   "passou": true
+  },
+  {
+   "ensaio": "os segredos ficam na guarda própria do sistema",
+   "passou": true
+  },
+  {
+   "ensaio": "nem a palavra-passe nem a chave ficam em claro na pasta de dados",
+   "passou": true
+  },
+  {
+   "ensaio": "segunda sessão: os registos e as definições continuam lá",
+   "passou": true
+  },
+  {
+   "ensaio": "segunda sessão: envia correio sem voltar a pedir a palavra-passe",
+   "passou": true
+  },
+  {
+   "ensaio": "segunda sessão: cria a referência com a chave guardada",
+   "passou": true
+  }
+ ]
+}
