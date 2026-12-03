@@ -52,6 +52,9 @@ jobs:
       - name: Fecho e reabertura, com a guarda dos segredos do sistema
         if: always()
         run: cd "$RUNNER_TEMP/p/contas-em-dia" && RESULTADO=r/reinicio.json node ensaios/ensaio-reinicio.js 2>&1 | cut -c1-1500
+      - name: Correio por um servidor verdadeiro (ligação cifrada e autenticação)
+        if: always()
+        run: cd "$RUNNER_TEMP/p/contas-em-dia" && RESULTADO=r/correio.json node ensaios/ensaio-correio-verdadeiro.js 2>&1 | cut -c1-1200
       - name: Arranque (Mac e Linux)
         if: always() && matrix.nome != 'windows'
         run: |
