@@ -1,0 +1,195 @@
+{
+ "sistema": "win32",
+ "certos": 47,
+ "falhados": 0,
+ "ensaios": [
+  {
+   "ensaio": "definições: NIF, desconto e meses sem cobrança",
+   "passou": true
+  },
+  {
+   "ensaio": "agravamento sem valor é recusado",
+   "passou": true
+  },
+  {
+   "ensaio": "agravamento ligado a partir de hoje",
+   "passou": true
+  },
+  {
+   "ensaio": "desconto de irmão na cobrança da segunda pessoa do agregado",
+   "passou": true
+  },
+  {
+   "ensaio": "há avisos por enviar para as duas cobranças do agregado",
+   "passou": true
+  },
+  {
+   "ensaio": "agregado: pré-visualização com o total, para quem tem endereço",
+   "passou": true
+  },
+  {
+   "ensaio": "agregado: segue uma só mensagem com os dois valores",
+   "passou": true
+  },
+  {
+   "ensaio": "quem não está em agregado recebe o aviso individual",
+   "passou": true
+  },
+  {
+   "ensaio": "grupo: cobrança lançada a todas as pessoas do grupo",
+   "passou": true
+  },
+  {
+   "ensaio": "grupo: cobrança sem descrição é recusada e não cria nada",
+   "passou": true
+  },
+  {
+   "ensaio": "grupo: mensagem para o grupo, uma por endereço, com os nomes trocados",
+   "passou": true
+  },
+  {
+   "ensaio": "grupo: mensagem sem assunto é recusada",
+   "passou": true
+  },
+  {
+   "ensaio": "as mensagens ao grupo ficam no registo",
+   "passou": true
+  },
+  {
+   "ensaio": "a confirmação leva a declaração de pagamento em PDF",
+   "passou": true
+  },
+  {
+   "ensaio": "outro programa lê a declaração",
+   "passou": true
+  },
+  {
+   "ensaio": "descarregar a declaração",
+   "passou": true
+  },
+  {
+   "ensaio": "não há declaração de uma cobrança por pagar",
+   "passou": true
+  },
+  {
+   "ensaio": "declaração de cobrança inexistente",
+   "passou": true
+  },
+  {
+   "ensaio": "com a declaração desligada, a confirmação segue sem anexo",
+   "passou": true
+  },
+  {
+   "ensaio": "mapa anual em PDF",
+   "passou": true
+  },
+  {
+   "ensaio": "mapa de um ano inválido",
+   "passou": true
+  },
+  {
+   "ensaio": "mapa anual enviado por correio, em anexo",
+   "passou": true
+  },
+  {
+   "ensaio": "mapa para quem não tem endereço: explica",
+   "passou": true
+  },
+  {
+   "ensaio": "agravamento: ao quarto dia de atraso ainda não",
+   "passou": true
+  },
+  {
+   "ensaio": "agravamento: ao quinto dia, as cobranças por pagar sobem",
+   "passou": true
+  },
+  {
+   "ensaio": "o lembrete do agregado já leva os valores agravados",
+   "passou": true
+  },
+  {
+   "ensaio": "agravamento retirado numa cobrança não volta",
+   "passou": true
+  },
+  {
+   "ensaio": "retirar duas vezes é recusado",
+   "passou": true
+  },
+  {
+   "ensaio": "extracto: uma transferência com o código do agregado paga tudo",
+   "passou": true
+  },
+  {
+   "ensaio": "a declaração indica o agravamento incluído",
+   "passou": true
+  },
+  {
+   "ensaio": "pausa: em Janeiro, quem está em pausa não tem cobrança e os outros têm",
+   "passou": true
+  },
+  {
+   "ensaio": "pausa: em Março, a cobrança volta",
+   "passou": true
+  },
+  {
+   "ensaio": "férias: em Agosto ninguém tem cobrança",
+   "passou": true
+  },
+  {
+   "ensaio": "lista do Excel com turma e família: cria o grupo, o agregado e o desconto",
+   "passou": true
+  },
+  {
+   "ensaio": "painel: filtra por grupo",
+   "passou": true
+  },
+  {
+   "ensaio": "painel: lança uma cobrança ao grupo",
+   "passou": true
+  },
+  {
+   "ensaio": "painel: envia uma mensagem ao grupo",
+   "passou": true
+  },
+  {
+   "ensaio": "painel: novo registo no agregado, com o desconto e o aviso do agregado",
+   "passou": true
+  },
+  {
+   "ensaio": "painel: põe um plano em pausa",
+   "passou": true
+  },
+  {
+   "ensaio": "painel: ficha com o agravamento, a declaração e o mapa anual",
+   "passou": true
+  },
+  {
+   "ensaio": "painel: descarrega a declaração em PDF",
+   "passou": true
+  },
+  {
+   "ensaio": "painel: descarrega o mapa anual em PDF",
+   "passou": true
+  },
+  {
+   "ensaio": "painel: envia o mapa anual por correio",
+   "passou": true
+  },
+  {
+   "ensaio": "painel: definições com férias, desconto e agravamento",
+   "passou": true
+  },
+  {
+   "ensaio": "painel: guarda as férias e o desconto",
+   "passou": true
+  },
+  {
+   "ensaio": "painel: as novas definições cabem num ecrã de telemóvel",
+   "passou": true
+  },
+  {
+   "ensaio": "painel: sem erros na consola",
+   "passou": true
+  }
+ ]
+}

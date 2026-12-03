@@ -1,0 +1,32 @@
+{
+ "sistema": "win32",
+ "servidor": "smtp.ethereal.email:587",
+ "certos": 6,
+ "falhados": 0,
+ "ensaios": [
+  {
+   "ensaio": "servidor verdadeiro: palavra-passe errada, com explicação",
+   "passou": true
+  },
+  {
+   "ensaio": "servidor verdadeiro: liga a conta",
+   "passou": true
+  },
+  {
+   "ensaio": "servidor verdadeiro: mensagem de ensaio aceite",
+   "passou": true
+  },
+  {
+   "ensaio": "servidor verdadeiro: aviso aceite, por ligação cifrada",
+   "passou": true
+  },
+  {
+   "ensaio": "servidor verdadeiro: envio em série",
+   "passou": true
+  },
+  {
+   "ensaio": "servidor inexistente, com explicação",
+   "passou": true
+  }
+ ]
+}
