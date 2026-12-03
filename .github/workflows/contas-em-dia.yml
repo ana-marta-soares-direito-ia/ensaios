@@ -49,6 +49,15 @@ jobs:
         run: |
           cd "$RUNNER_TEMP/p/contas-em-dia"; P="$(pwd)/estado/index.html"; if [ "${{ matrix.nome }}" = "windows" ]; then P="/$(cygpath -m "$P")"; fi
           PAGINA_ESTADO="$P" RESULTADO=r/programa.json node ensaios/ensaio-programa.js r 2>&1 | grep -v "^Warning\|^Require\|^- " | cut -c1-1500
+      - name: Leitor de PDF (para confirmar que outro programa lê os documentos)
+        if: always() && matrix.nome != 'windows'
+        continue-on-error: true
+        timeout-minutes: 8
+        run: |
+          if [ "${{ matrix.nome }}" = "linux" ]; then sudo apt-get update -qq >/dev/null; sudo apt-get install -y -qq poppler-utils >/dev/null; else brew install poppler >/dev/null 2>&1; fi; pdftotext -v 2>&1 | head -1
+      - name: Melhorias da versão 1.1 (documentos em PDF, grupos, agregados, agravamento e pausas)
+        if: always()
+        run: cd "$RUNNER_TEMP/p/contas-em-dia" && RESULTADO=r/melhorias.json node ensaios/ensaio-melhorias.js r 2>&1 | grep -v "^Warning\|^Require\|^- " | cut -c1-1500
       - name: Fecho e reabertura, com a guarda dos segredos do sistema
         if: always()
         run: cd "$RUNNER_TEMP/p/contas-em-dia" && RESULTADO=r/reinicio.json node ensaios/ensaio-reinicio.js 2>&1 | cut -c1-1500
