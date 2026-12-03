@@ -1,0 +1,379 @@
+{
+ "sistema": "win32",
+ "certos": 93,
+ "falhados": 0,
+ "ensaios": [
+  {
+   "ensaio": "licença: aceita o código do produto",
+   "passou": true
+  },
+  {
+   "ensaio": "licença: recusa o código de outro produto",
+   "passou": true
+  },
+  {
+   "ensaio": "licença: recusa um código expirado",
+   "passou": true
+  },
+  {
+   "ensaio": "licença: recusa um código alterado",
+   "passou": true
+  },
+  {
+   "ensaio": "licença: a chave verdadeira não aceita um código de ensaio",
+   "passou": true
+  },
+  {
+   "ensaio": "arranca vazio",
+   "passou": true
+  },
+  {
+   "ensaio": "guarda as definições",
+   "passou": true
+  },
+  {
+   "ensaio": "recusa um IBAN errado",
+   "passou": true
+  },
+  {
+   "ensaio": "não liga o envio automático sem correio",
+   "passou": true
+  },
+  {
+   "ensaio": "recusa um correio errado",
+   "passou": true
+  },
+  {
+   "ensaio": "importa a lista do Excel, sem repetir quem já existe",
+   "passou": true
+  },
+  {
+   "ensaio": "a lista traz o plano e a cobrança do mês",
+   "passou": true
+  },
+  {
+   "ensaio": "as cobranças foram criadas até ao mês corrente",
+   "passou": true
+  },
+  {
+   "ensaio": "o resumo soma o que está em atraso",
+   "passou": true
+  },
+  {
+   "ensaio": "cobrança avulsa",
+   "passou": true
+  },
+  {
+   "ensaio": "lê o extracto e regista os pagamentos certos",
+   "passou": true
+  },
+  {
+   "ensaio": "dois meses da Maria pagos pelo extracto",
+   "passou": true
+  },
+  {
+   "ensaio": "o apelido comum fica por confirmar",
+   "passou": true
+  },
+  {
+   "ensaio": "o mesmo extracto, lido outra vez, não duplica",
+   "passou": true
+  },
+  {
+   "ensaio": "confirma uma sugestão",
+   "passou": true
+  },
+  {
+   "ensaio": "não regista duas vezes o mesmo pagamento",
+   "passou": true
+  },
+  {
+   "ensaio": "põe de parte uma entrada que não é de alunos",
+   "passou": true
+  },
+  {
+   "ensaio": "lê o extracto em Excel e reconhece o código do aluno",
+   "passou": true
+  },
+  {
+   "ensaio": "lê o formato antigo do Excel",
+   "passou": true
+  },
+  {
+   "ensaio": "lê a página que alguns bancos gravam como Excel",
+   "passou": true
+  },
+  {
+   "ensaio": "explica o que fazer com um PDF",
+   "passou": true
+  },
+  {
+   "ensaio": "recusa um ficheiro sem movimentos",
+   "passou": true
+  },
+  {
+   "ensaio": "compõe o aviso com os dados de pagamento e a ligação",
+   "passou": true
+  },
+  {
+   "ensaio": "sem correio ligado, o envio falha com explicação",
+   "passou": true
+  },
+  {
+   "ensaio": "palavra-passe errada: diz o que se passa",
+   "passou": true
+  },
+  {
+   "ensaio": "liga o correio",
+   "passou": true
+  },
+  {
+   "ensaio": "a palavra-passe não fica em claro em lado nenhum",
+   "passou": true
+  },
+  {
+   "ensaio": "mensagem de ensaio",
+   "passou": true
+  },
+  {
+   "ensaio": "envia o aviso pela conta de quem cobra",
+   "passou": true
+  },
+  {
+   "ensaio": "a mensagem segue em texto e em HTML",
+   "passou": true
+  },
+  {
+   "ensaio": "endereço recusado pelo servidor: fica registado como falhado",
+   "passou": true
+  },
+  {
+   "ensaio": "sem endereço: explica",
+   "passou": true
+  },
+  {
+   "ensaio": "o registo das mensagens guarda o que seguiu e o que falhou",
+   "passou": true
+  },
+  {
+   "ensaio": "há mensagens por enviar hoje",
+   "passou": true
+  },
+  {
+   "ensaio": "envia de uma vez as que estão por enviar",
+   "passou": true
+  },
+  {
+   "ensaio": "as confirmações dizem que não são recibo",
+   "passou": true
+  },
+  {
+   "ensaio": "não repete o que já seguiu",
+   "passou": true
+  },
+  {
+   "ensaio": "envio automático: a ronda envia o resumo do mês",
+   "passou": true
+  },
+  {
+   "ensaio": "a ronda seguinte não repete",
+   "passou": true
+  },
+  {
+   "ensaio": "texto escrito por quem usa",
+   "passou": true
+  },
+  {
+   "ensaio": "pagamento registado à mão",
+   "passou": true
+  },
+  {
+   "ensaio": "reabrir e anular",
+   "passou": true
+  },
+  {
+   "ensaio": "não apaga quem tem pagamentos",
+   "passou": true
+  },
+  {
+   "ensaio": "a ligação pessoal leva a situação, sem dados de pagamento nem contactos",
+   "passou": true
+  },
+  {
+   "ensaio": "Eupago: recusa uma chave mal escrita",
+   "passou": true
+  },
+  {
+   "ensaio": "Eupago: chave não aceite, com explicação",
+   "passou": true
+  },
+  {
+   "ensaio": "Eupago: liga a conta",
+   "passou": true
+  },
+  {
+   "ensaio": "Eupago: a chave não fica em claro nem segue para o painel",
+   "passou": true
+  },
+  {
+   "ensaio": "Eupago: a mensagem leva a referência da cobrança",
+   "passou": true
+  },
+  {
+   "ensaio": "Eupago: o pedido segue como a documentação descreve",
+   "passou": true
+  },
+  {
+   "ensaio": "Eupago: não cria duas referências para a mesma cobrança",
+   "passou": true
+  },
+  {
+   "ensaio": "Eupago: referência por pagar fica como está",
+   "passou": true
+  },
+  {
+   "ensaio": "Eupago: regista sozinho o pagamento por referência",
+   "passou": true
+  },
+  {
+   "ensaio": "Eupago: o pagamento pede a confirmação ao aluno",
+   "passou": true
+  },
+  {
+   "ensaio": "Eupago: avisa quando a referência é paga depois de a cobrança estar fechada",
+   "passou": true
+  },
+  {
+   "ensaio": "Eupago: abaixo de 1 €, a mensagem segue sem referência",
+   "passou": true
+  },
+  {
+   "ensaio": "Eupago: sem ligação, a mensagem segue com os outros meios e diz porquê",
+   "passou": true
+  },
+  {
+   "ensaio": "Eupago: sem ligação, a verificação explica",
+   "passou": true
+  },
+  {
+   "ensaio": "descarrega as cobranças para o Excel",
+   "passou": true
+  },
+  {
+   "ensaio": "a cópia não leva a palavra-passe",
+   "passou": true
+  },
+  {
+   "ensaio": "repõe a partir de uma cópia",
+   "passou": true
+  },
+  {
+   "ensaio": "recusa um ficheiro que não é uma cópia",
+   "passou": true
+  },
+  {
+   "ensaio": "guarda uma cópia diária",
+   "passou": true
+  },
+  {
+   "ensaio": "uma página da Internet não consegue dar ordens ao programa",
+   "passou": true
+  },
+  {
+   "ensaio": "recusa pedidos com outro nome de servidor",
+   "passou": true
+  },
+  {
+   "ensaio": "não serve ficheiros fora do painel",
+   "passou": true
+  },
+  {
+   "ensaio": "painel: visão geral com os números do mês",
+   "passou": true
+  },
+  {
+   "ensaio": "painel: a faixa resume a situação",
+   "passou": true
+  },
+  {
+   "ensaio": "painel: usa a designação escolhida",
+   "passou": true
+  },
+  {
+   "ensaio": "painel: cria um registo com o plano e a primeira cobrança",
+   "passou": true
+  },
+  {
+   "ensaio": "painel: regista um pagamento à mão",
+   "passou": true
+  },
+  {
+   "ensaio": "painel: lê o extracto e mostra o resultado",
+   "passou": true
+  },
+  {
+   "ensaio": "painel: associa à mão uma entrada a uma cobrança",
+   "passou": true
+  },
+  {
+   "ensaio": "painel: lista as mensagens por enviar e as enviadas",
+   "passou": true
+  },
+  {
+   "ensaio": "painel: mostra a mensagem antes de a enviar",
+   "passou": true
+  },
+  {
+   "ensaio": "painel: envia a mensagem por correio",
+   "passou": true
+  },
+  {
+   "ensaio": "painel: cobranças do mês com totais",
+   "passou": true
+  },
+  {
+   "ensaio": "painel: muda de mês",
+   "passou": true
+  },
+  {
+   "ensaio": "painel: cabe num ecrã de telemóvel",
+   "passou": true
+  },
+  {
+   "ensaio": "painel: definições com o correio ligado e os avisos legais",
+   "passou": true
+  },
+  {
+   "ensaio": "painel: definições mostram a conta da Eupago ligada",
+   "passou": true
+  },
+  {
+   "ensaio": "painel: muda a designação para qualquer actividade",
+   "passou": true
+  },
+  {
+   "ensaio": "painel: sem erros na consola",
+   "passou": true
+  },
+  {
+   "ensaio": "página da ligação: mostra a situação de quem a recebe",
+   "passou": true
+  },
+  {
+   "ensaio": "página da ligação: não mostra dados de pagamento nem contactos",
+   "passou": true
+  },
+  {
+   "ensaio": "página da ligação: ligação estragada, com explicação",
+   "passou": true
+  },
+  {
+   "ensaio": "página da ligação: o conteúdo da ligação nunca é executado",
+   "passou": true
+  },
+  {
+   "ensaio": "base ilegível: repõe a cópia mais recente, sem perder registos",
+   "passou": true
+  }
+ ]
+}
