@@ -1,7 +1,8 @@
-40
-https://cursos-ana-marta-soares.pages.dev/departamento-laboral/
-https://cursos-ana-marta-soares.pages.dev/departamento-laboral/app.js
-https://cursos-ana-marta-soares.pages.dev/departamento-laboral/api/fonte?u=https%3A%2F%2Fwww.dgsi.pt%2Fjstj.nsf%3FOpenDatabase
-https://cursos-ana-marta-soares.pages.dev/departamento-penal/
-https://cursos-ana-marta-soares.pages.dev/fontes-abertas-programa/
-# 1796754720
+700|
+https://data.dre.pt/eli/lei/7/2009/p/cons/20250327/pt/html
+https://data.dre.pt/eli/lei/7/2009/p/cons/pt/html
+https://data.dre.pt/eli/lei/7/2009/02/12/p/dre/pt/html
+https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2009-34546475
+https://diariodarepublica.pt/dr/pesquisa/-/search/basic?q=trabalho+suplementar
+https://raw.githubusercontent.com/legalize-dev/legalize-pt/main/pt/2009/DRE-2009-7-602073.md
+# 1796755822
