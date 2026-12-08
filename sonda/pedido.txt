@@ -1,6 +1,7 @@
-30
-https://cursos-ana-marta-soares.pages.dev/verificador-de-pagamentos-programa/
-https://cursos-ana-marta-soares.pages.dev/reconstituicao-da-burla-programa/
-https://cursos-ana-marta-soares.pages.dev/detector-de-falsificacoes-programa/
-https://cursos-ana-marta-soares.pages.dev/treino-antifraude-programa/
-# 1795982585
+40
+https://cursos-ana-marta-soares.pages.dev/departamento-laboral/
+https://cursos-ana-marta-soares.pages.dev/departamento-laboral/app.js
+https://cursos-ana-marta-soares.pages.dev/departamento-laboral/api/fonte?u=https%3A%2F%2Fwww.dgsi.pt%2Fjstj.nsf%3FOpenDatabase
+https://cursos-ana-marta-soares.pages.dev/departamento-penal/
+https://cursos-ana-marta-soares.pages.dev/fontes-abertas-programa/
+# 1796754720
