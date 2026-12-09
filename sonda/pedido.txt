@@ -1,8 +1,4 @@
-60
-https://equipa-ccp-ana-marta-soares.pages.dev/juris.bundle.js
-https://equipa-ccp-ana-marta-soares.pages.dev/api/fonte
-https://equipa-contencioso-ana-marta-soares.pages.dev/app/app.bundle.js
-https://peca-a-peca-ana-marta-soares.pages.dev/api/ia
-https://equipa-familia-sucessoes-ana-marta-soares.pages.dev/app/app.bundle.js
-https://cursos-ana-marta-soares.pages.dev/departamento-penal/app.js
-# 1796837655
+160|Jurisprud
+https://marta-soares-direito-ia.pt/ferramentas/equipa-de-contencioso.html
+https://cursos-ana-marta-soares.pages.dev/departamentos/fiscal/
+# 1796837898
