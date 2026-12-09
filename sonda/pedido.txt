@@ -1,4 +1,4 @@
-160|Jurisprud
-https://marta-soares-direito-ia.pt/ferramentas/equipa-de-contencioso.html
-https://cursos-ana-marta-soares.pages.dev/departamentos/fiscal/
-# 1796837898
+120|Jurisprudência do caso
+https://www.marta-soares-direito-ia.pt/ferramentas/equipa-de-contencioso.html
+https://ana-marta-soares.netlify.app/ferramentas/equipa-de-contencioso.html
+# 1796837948
